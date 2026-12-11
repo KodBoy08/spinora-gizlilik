@@ -1,0 +1,1 @@
+# spinora-gizlilik
